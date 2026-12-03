@@ -1,0 +1,10 @@
+DATABASE_URL=sqlite:///./test.db
+
+pip install sqlalchemy alembic python-dotenv
+python -m alembic init alembic
+python -m alembic revision --autogenerate -m "create customers"
+python -m alembic upgrade head
+python -m alembic revision --autogenerate -m "add phone"
+python -m alembic upgrade head
+python -m alembic downgrade -1
+python -m alembic history
