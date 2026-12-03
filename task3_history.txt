@@ -1,0 +1,5 @@
+a1b2c3 -> d4e5f6 (head), add phone
+a1b2c3, create customers
+
+upgrade head -> customers table created
+downgrade -1 -> phone column removed
